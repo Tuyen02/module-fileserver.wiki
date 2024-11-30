@@ -5,7 +5,9 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 ## 1.Hướng dẫn cài đặt
 Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wiki.nukeviet.vn/nukeviet4:setup:localhost
+
 Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
+
 ## 2.Hướng dẫn sử dụng
 ### a.	Chức năng xem nôi dung file/ xem nội dung folder
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
