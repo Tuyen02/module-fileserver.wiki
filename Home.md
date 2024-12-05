@@ -8,7 +8,7 @@ Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wik
 
 Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
 
-## 2.Hướng dẫn sử dụng
+## 2.Hướng dẫn sử dụng ngoài site
 ### a.	Chức năng xem nôi dung file/ xem nội dung folder
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
 1. Chọn folder để xem các file/ folder con:
@@ -172,6 +172,14 @@ Cách hoạt động:
 Chọn checkbox các file cần xóa >> nhấn nút xóa như trên hình >> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture32.png)
+## 3.Hướng dẫn sử dụng admin site
 
+![Hình ảnh giao diện admin](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/img35.png)
+
+Bạn có thẻ thay đổi nhóm người có quyền có quyền truy cập bằng cách nhập mã nhóm người.
+
+Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài khoản có sẵn trong nukeViet như hình sau:
+
+![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/img36.png)
 
 
