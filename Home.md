@@ -1,4 +1,4 @@
-# Tài liệu hướng dẫn cài đặt và sử dụng module Fileserver
+# Tài liệu hướng dẫn cài đặt và sử dụng module Fileserver trong localhost
 Module fileserver - module cho phép người dùng quản lý dữ liệu như 1 dịch vụ quản lý và lưu trữ, cho phép người dùng chia sẻ tập tin, tài liệu, …
 
 ![Giao diện module file-server](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Giao%20di%E1%BB%87n%20module%20fileserver.png)
@@ -7,6 +7,8 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wiki.nukeviet.vn/nukeviet4:setup:localhost
 
 Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
+
+Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
 
 ## 2.Hướng dẫn sử dụng ngoài site
 ### a.	Chức năng xem nôi dung file/ xem nội dung folder
@@ -174,12 +176,23 @@ Chọn checkbox các file cần xóa >> nhấn nút xóa như trên hình >> xá
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture32.png)
 ## 3.Hướng dẫn sử dụng admin site
 
-![Hình ảnh giao diện admin](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/img35.png)
+![Hình ảnh giao diện admin](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/pic33.png)
 
-Bạn có thẻ thay đổi nhóm người có quyền có quyền truy cập bằng cách nhập mã nhóm người.
+Bạn có thẻ thay đổi nhóm người có quyền có quyền truy cập bằng cách chọn nhóm người.
 
 Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài khoản có sẵn trong nukeViet như hình sau:
 
 ![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/img36.png)
+
+Ngoài ra bạn có thể export dữ liệu ra file excel như sau:
+
+![Xuất dữ liệu ra excel](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/pic34.png)
+
+Và cũng có thể import dữ liệu có sẵn vào module:
+
+![Import dữ liệu](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/pic35.png)
+
+
+
 
 
