@@ -1,7 +1,7 @@
 # Tài liệu hướng dẫn cài đặt và sử dụng module Fileserver trong localhost
 Module fileserver - module cho phép người dùng quản lý dữ liệu như 1 dịch vụ quản lý và lưu trữ, cho phép người dùng chia sẻ tập tin, tài liệu, …
 
-![Giao diện module file-server](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Giao%20di%E1%BB%87n%20module%20fileserver.png)
+![Giao diện module file-server](https://github.com/Tuyen02/Wiki_imgs/blob/main/Giao%20di%E1%BB%87n%20module%20fileserver.png)
 
 ## 1.Hướng dẫn cài đặt
 Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wiki.nukeviet.vn/nukeviet4:setup:localhost (nên chọn chế độ đa ngôn ngữ)
@@ -15,26 +15,26 @@ Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
 1. Chọn folder để xem các file/ folder con:
 
-![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture2.png)
+![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture2.png)
 
 2.Chọn file để xem được nội dung của file:
 
-![Hình ảnh xem nội dung file](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture3.png)
+![Hình ảnh xem nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture3.png)
 
 3.Chọn file để xem nội dung các file đã nén
 
-![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture4.png)
+![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture4.png)
 
 Lưu ý: module mới chỉ phát triển để có thể xem nội dung của file text. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
 ### b.	Chức năng tìm kiếm file
 Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
 Thao tác: nhập dữ liệu cần tìm >> chọn thể loại >> nhấn nút tìm kiếm
 
-![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture5.png)
+![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture5.png)
 
 Kết quả trả về sẽ có dạng như sau: 
 
-![Hình ảnh hiển thị dữ liệu tìm kiếm](https://github.com/Tuyen02/module-fileserver/blob/main/wiki_images/Picture6.png)
+![Hình ảnh hiển thị dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture6.png)
 
 ### c.Chức năng tạo file/folder mới
 Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’  
