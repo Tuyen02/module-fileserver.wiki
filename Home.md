@@ -176,7 +176,7 @@ Chọn checkbox các file cần xóa >> nhấn nút xóa như trên hình >> xá
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture32.png)
 ## 3.Hướng dẫn sử dụng admin site
 
-![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic33.png)
+![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
 Bạn có thẻ thay đổi nhóm người có quyền có quyền truy cập bằng cách chọn nhóm người.
 
