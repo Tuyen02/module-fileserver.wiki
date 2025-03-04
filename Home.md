@@ -175,6 +175,7 @@ Chọn checkbox các file cần xóa >> nhấn nút xóa như trên hình >> xá
 
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture32.png)
 ## 3.Hướng dẫn sử dụng admin site
+a.Chức năng cấp quyền truy cập
 
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
@@ -184,13 +185,23 @@ Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài 
 
 ![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/Wiki_imgs/blob/main/img36.png)
 
+b. Chức năng export dữ liệu
+
 Ngoài ra bạn có thể export dữ liệu ra file excel như sau:
 
 ![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic34.png)
 
+c. Chức năng import dữ liệu
+
 Và cũng có thể import dữ liệu có sẵn vào module:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic35.png)
+
+d. Chức năng xem lịch sử xóa file
+
+![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
+
+Tại đây bạn có thể xem danh sách các file đã bị xóa trong 30 ngày. Bạn có thể sử dụng chức năng khôi phục hay xóa vĩnh viễn file/folder khỏi hệ thống.
 
 
 
