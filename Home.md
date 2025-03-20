@@ -26,15 +26,14 @@ Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder r
 
 ### b.	Chức năng xem nôi dung file/ xem nội dung folder
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
-1. Chọn folder để xem các file/ folder con:
+* Chọn folder để xem các file/ folder con:
 
 ![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture2.png)
 
-2.Chọn file để xem được nội dung của file:
+* Chọn file để xem được nội dung của file:
 
 ![Hình ảnh xem nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture3.png)
-
-3.Chọn file để xem nội dung các file đã nén
+* Chọn file để xem nội dung các file đã nén
 
 ![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture4.png)
 
