@@ -11,7 +11,20 @@ Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileser
 Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
 
 ## 2.Hướng dẫn sử dụng ngoài site
-### a.	Chức năng xem nôi dung file/ xem nội dung folder
+### a.Chức năng tạo file/folder mới
+Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’  
+vd: /uploads/fileserver/abc
+Các thao tác tại file/folder mới như sau:
+Click nút tạo mới >> Hộp thoai tạo mới xuất hiện 
+
+![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture7.png)
+
+>>Người dùng chọn loại và điền tên file/folder muốn tạo >> kích nút ‘Tạo mới’ 
+Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
+
+![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture8.png)
+
+### b.	Chức năng xem nôi dung file/ xem nội dung folder
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
 1. Chọn folder để xem các file/ folder con:
 
@@ -25,8 +38,8 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 
 ![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture4.png)
 
-Lưu ý: module mới chỉ phát triển để có thể xem nội dung của file text. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
-### b.	Chức năng tìm kiếm file
+Lưu ý: module mới chỉ phát triển để có thể xem nội dung của file text, ảnh. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
+### c.	Chức năng tìm kiếm file
 Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
 Thao tác: nhập dữ liệu cần tìm >> chọn thể loại >> nhấn nút tìm kiếm
 
@@ -35,19 +48,6 @@ Thao tác: nhập dữ liệu cần tìm >> chọn thể loại >> nhấn nút t
 Kết quả trả về sẽ có dạng như sau: 
 
 ![Hình ảnh hiển thị dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture6.png)
-
-### c.Chức năng tạo file/folder mới
-Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’  
-vd: /uploads/fileserver/abc
-Các thao tác tại file/folder mới như sau:
-Click nút tạo mới >> Hộp thoai tạo mới xuất hiện 
-
-![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture7.png)
-
->>Người dùng chọn loại và điền tên file/folder muốn tạo >> kích nút ‘Tạo mới’ 
-Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
-
-![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture8.png)
 
 ### d.Chức năng Upload file
 Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘C:\xampp\htdocs\nukeviet\uploads\fileserver\’ 
