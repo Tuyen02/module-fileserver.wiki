@@ -80,7 +80,7 @@ Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hìn
 
 ![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture14.png)
 
->> nhập tên mới và nhấn nút xác nhận >> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
+Nhập tên mới và nhấn nút xác nhận >> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
 
 ![Hình ảnh hiển thị kết quả sau khi đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture15.png)
 
