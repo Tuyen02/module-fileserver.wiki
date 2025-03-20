@@ -12,14 +12,14 @@ Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập
 
 ## 2.Hướng dẫn sử dụng ngoài site
 ### a.Chức năng tạo file/folder mới
-Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’  
-vd: /uploads/fileserver/abc
+Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
+
 Các thao tác tại file/folder mới như sau:
-Click nút tạo mới >> Hộp thoai tạo mới xuất hiện 
+* Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
 ![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture7.png)
 
->>Người dùng chọn loại và điền tên file/folder muốn tạo >> kích nút ‘Tạo mới’ 
+* Chọn loại và điền tên file/folder muốn tạo -> kích nút ‘Tạo mới’ 
 Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
 
 ![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture8.png)
@@ -41,7 +41,7 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 Lưu ý: module mới chỉ phát triển để có thể xem nội dung của file text, ảnh. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
 ### c.	Chức năng tìm kiếm file
 Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
-Thao tác: nhập dữ liệu cần tìm >> chọn thể loại >> nhấn nút tìm kiếm
+* Nhập dữ liệu cần tìm -> chọn thể loại -> nhấn nút tìm kiếm
 
 ![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture5.png)
 
@@ -52,7 +52,7 @@ Kết quả trả về sẽ có dạng như sau:
 ### d.Chức năng Upload file
 Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘C:\xampp\htdocs\nukeviet\uploads\fileserver\’ 
 Cách hoạt động:
-Kích nút upload >> Chọn file cần upload >> Nhấn mở >> File sẽ được thêm và hiển thị ra màn hình
+* Kích nút upload -> Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
 
 ![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture9.png)
 
@@ -66,7 +66,7 @@ Cách hoạt động:
 
 ![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture11.png)
 
-Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên >> Hệ thống sẽ hiển thị thông báo và người dùng nhấn nút xác nhận xóa ( bạn cũng có thể nhấn hủy) >>Hệ thống thông báo và hiển thị lại dữ liệu sau khi xóa
+* Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên -> Hệ thống sẽ hiển thị thông báo và người dùng nhấn nút xác nhận xóa ( bạn cũng có thể nhấn hủy) -> Hệ thống thông báo và hiển thị lại dữ liệu sau khi xóa
 
 ![Hình ảnh hiển thị kết quả sau khi xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture12.png)
 
@@ -76,11 +76,11 @@ Cách hoạt động:
 
 ![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture13.png)
 
-Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
+* Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
 
 ![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture14.png)
 
-Nhập tên mới và nhấn nút xác nhận >> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
+* Nhập tên mới và nhấn nút xác nhận -> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
 
 ![Hình ảnh hiển thị kết quả sau khi đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture15.png)
 
@@ -92,7 +92,7 @@ Chức năng này cho phép người dùng cập nhật, thêm mới nội dung 
 ![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture16.png)
 
 Cách hoạt động: 
-Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) >> thêm /sửa nội dung >> nhấn lưu >> hệ thống sẽ trả về kết quả.
+* Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) -> thêm /sửa nội dung -> nhấn lưu -> hệ thống sẽ trả về kết quả.
 
 ![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture17.png)
 
@@ -103,19 +103,19 @@ Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sa
 ![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture18.png)
 
 Cách hoạt động: 
-Click nút icon như trong hình trên >> hệ thống sẽ chuyển sang trang sao chép
+* Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
 
 ![Hình ảnh chọn folder đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture19.png)
 
-Hệ thống sẽ hiển thị các folder cùng cấp trước >>Nếu người dùng muốn chọn các folder khác thì có thể nhấn vào folder mong muốn >> 
+* Hệ thống sẽ hiển thị các folder cùng cấp trước -> Nếu người dùng muốn chọn các folder khác thì có thể nhấn vào folder mong muốn -> 
 
 ![Hình ảnh button cho phép xem các folder cấp cao hơn](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture20.png)
 
-Hệ thống sẽ lấy ra các folder khác nằm trong phần folder đã chọn ở trên >> Nếu người dùng muốn lựa chọn lại các folder trước đó thì có thể sử dụng button xem các folder trước như trên hình >> Khi đã chọn được folder mong muốn thì người dùng sẽ có thể lựa chọn sao chép hoặc di chuyển file bằng 2 button trên hình >> Hệ thống sẽ trả về kết quả 
+* Hệ thống sẽ lấy ra các folder khác nằm trong phần folder đã chọn ở trên -> Nếu người dùng muốn lựa chọn lại các folder trước đó thì có thể sử dụng button xem các folder trước như trên hình -> Khi đã chọn được folder mong muốn thì người dùng sẽ có thể lựa chọn sao chép hoặc di chuyển file bằng 2 button trên hình -> Hệ thống sẽ trả về kết quả 
 
 ![Hình ảnh hiển thị kết quả sao chép thành công](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture21.png)
 
-Nếu trong thư mục đích đã có file trùng tên. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
+* Nếu trong thư mục đích đã có file trùng tên. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
 
 ![Hình ảnh hiển thị kết quả sao chép thất bại vì file đã tồn tại](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture22.png)
 
@@ -135,7 +135,7 @@ Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file c
 
 Hình trên là giao diện hiển thị của nhóm người dùng với những file có quyền đọc. 
 Cách hoạt động như sau: 
-Click nút thay đổi quyền >> lựa chọn quyền tương ứng >> nhấn lưu để cập nhật.
+* Click nút thay đổi quyền -> lựa chọn quyền tương ứng -> nhấn lưu để cập nhật.
 
 ![Hình ảnh giao diện xử lý phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture25.png)
 
@@ -143,25 +143,27 @@ Quyền sẽ được tính bằng cách cộng các check box theo cột: với
 
 ### j.Chức năng download
 Chức năng này cho phép bạn tải file từ hệ thống về máy.
-Cách hoạt động: click vào icon download tương ứng với file muốn tải xuống.
+Cách hoạt động: 
+* Click vào icon download tương ứng với file muốn tải xuống.
 
 ![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture26.png)
 
 ### k.Chức năng nén file và giải nén
 Chức năng này cho phép tạo file nén các file/folder cần thiết.
-Cách hoạt động: Click chọn checkbox các file cần nén và click vào nút nén
+Cách hoạt động: 
+* Click chọn checkbox các file cần nén và click vào nút nén
 
 ![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture27.png)
 
-Hệ thống sẽ thông báo kết quả và hiển thị ra màn hình dữ liệu sau khi nén:
+* Hệ thống sẽ thông báo kết quả và hiển thị ra màn hình dữ liệu sau khi nén:
 
 ![Hình ảnh hiển thị kết quả màn hình sau khi nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture28.png)
 
-Người dùng có thể click vào xem nội dung file nén và nhấn nút giải nén nếu cần. 
+*  Click vào xem nội dung file nén và nhấn nút giải nén nếu cần. 
 
 ![Hình ảnh hiển thị nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture29.png)
 
-Hệ thống sẽ thông báo kết quả nén và hiển thị lại kết quả file giải nén ở màn hình chính như sau: 
+* Hệ thống sẽ thông báo kết quả nén và hiển thị lại kết quả file giải nén ở màn hình chính như sau: 
 
 ![Hình ảnh hiển thị kết quả sau khi giải nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture30.png)
 
@@ -171,7 +173,7 @@ Chức năng này cho phép bạn có thể xóa các nhiều file trong 1 lần
 ![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture31.png)
 
 Cách hoạt động:
-Chọn checkbox các file cần xóa >> nhấn nút xóa như trên hình >> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
+* Chọn checkbox các file cần xóa -> nhấn nút xóa như trên hình -> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture32.png)
 ## 3.Hướng dẫn sử dụng admin site
@@ -179,7 +181,7 @@ a.Chức năng cấp quyền truy cập
 
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
-Bạn có thẻ thay đổi nhóm người có quyền có quyền truy cập bằng cách chọn nhóm người.
+* Chọn nhóm người và nhấn xác nhận để thay đổi nhóm người có quyền có quyền truy cập.
 
 Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài khoản có sẵn trong nukeViet như hình sau:
 
@@ -187,13 +189,13 @@ Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài 
 
 b. Chức năng export dữ liệu
 
-Ngoài ra bạn có thể export dữ liệu ra file excel như sau:
+* Xuất dữ liệu ra file excel như sau:
 
 ![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic34.png)
 
 c. Chức năng import dữ liệu
 
-Và cũng có thể import dữ liệu có sẵn vào module:
+* Nhập dữ liệu có sẵn vào module:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic35.png)
 
@@ -201,7 +203,15 @@ d. Chức năng xem lịch sử xóa file
 
 ![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
 
-Tại đây bạn có thể xem danh sách các file đã bị xóa trong 30 ngày. Bạn có thể sử dụng chức năng khôi phục hay xóa vĩnh viễn file/folder khỏi hệ thống.
+Các thao tác:
+
+* Tìm kiếm các folder/file đã bị xóa
+
+* Khôi phục các folder/file
+
+* Xóa vĩnh viễn khỏi hệ thống
+
+Lưu ý: Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
 
 
 
