@@ -11,7 +11,7 @@ Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileser
 Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
 
 ## 2. Hướng dẫn sử dụng ngoài site
-### a.Chức năng tạo file/folder mới
+### a. Chức năng tạo file/folder mới
 Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
 
 Các thao tác tại file/folder mới như sau:
