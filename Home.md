@@ -12,6 +12,7 @@ Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập
 
 Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.
 Để cấu hình elastic hãy sửa lại ở file /fileserver/functions.php
+
 ![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/elastic_config.png)
 
 ## 2. Hướng dẫn sử dụng ngoài site
