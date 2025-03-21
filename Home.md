@@ -13,9 +13,9 @@ Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập
 Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
 
-Để cấu hình elastic hãy sửa lại ở file /fileserver/functions.php
+Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost)
 
-![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/elastic_config.png)
+![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/Cauhinh.png)
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo file/folder mới
@@ -183,7 +183,18 @@ Cách hoạt động:
 
 ![Hình ảnh hiển thị kết quả sau khi xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture32.png)
 ## 3. Hướng dẫn sử dụng admin site
-a. Chức năng cấp quyền truy cập
+
+a. Cấu hình module
+
+![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/Cauhinh.png)
+
+* Bước 1: Cài đặt elastic và chạy elastic
+* Bước 2: Vào trang cấu hình như trong ảnh và chọn check box , điền thông tin cấu hình elasticsearch
+* Bước 3: Nhấn xác nhận
+
+Lưu ý: Luôn phải bật elastic để sử dụng tính năng này.
+
+b. Chức năng cấp quyền truy cập
 
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
@@ -193,19 +204,19 @@ Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài 
 
 ![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/Wiki_imgs/blob/main/img36.png)
 
-b. Chức năng export dữ liệu
+c. Chức năng export dữ liệu
 
 * Xuất dữ liệu ra file excel như sau:
 
 ![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic34.png)
 
-c. Chức năng import dữ liệu
+d. Chức năng import dữ liệu
 
 * Nhập dữ liệu có sẵn vào module:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic35.png)
 
-d. Chức năng xem lịch sử xóa file
+e. Chức năng xem lịch sử xóa file
 
 ![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
 
@@ -218,6 +229,8 @@ Các thao tác:
 * Xóa vĩnh viễn khỏi hệ thống
 
 Lưu ý: Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
+
+
 
 
 
