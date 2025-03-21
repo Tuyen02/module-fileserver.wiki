@@ -11,8 +11,7 @@ Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileser
 Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
 
 Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
-Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau 
-[https://www.youtube.com/watch?v=Sf196Do48n8]( Installation of PhpSpreadsheet in CodeIgniter using Composer)
+Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
 Để cấu hình elastic hãy sửa lại ở file /fileserver/functions.php
 
 ![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/elastic_config.png)
