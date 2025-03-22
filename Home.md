@@ -24,7 +24,7 @@ Chức năng này cho phép người dùng thêm mới file/folder cả trong cs
 Các thao tác tại file/folder mới như sau:
 * Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
-![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture7.png)
+![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc.png)
 
 * Chọn loại và điền tên file/folder muốn tạo -> kích nút ‘Tạo mới’ 
 Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
