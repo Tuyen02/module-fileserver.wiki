@@ -27,9 +27,14 @@ Các thao tác tại file/folder mới như sau:
 ![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc.png)
 
 * Chọn loại và điền tên file/folder muốn tạo -> kích nút ‘Tạo mới’ 
+
+* Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới
+
+![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/nhap%20treng%20ten.png)
+
 Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
 
-![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture8.png)
+![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/sucessmess.png)
 
 ### b. Chức năng xem nôi dung file/ xem nội dung folder
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
