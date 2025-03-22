@@ -87,7 +87,7 @@ Cách hoạt động:
 Chức năng này cho phép người dùng đổi tên file/folder.
 Cách hoạt động: 
 
-![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture13.png)
+![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/renamebtn.png)
 
 * Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
 
