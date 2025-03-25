@@ -13,7 +13,7 @@ Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập
 Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
 
-Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost)
+Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost và đang ở chế độ thử nghiệm)
 
 ![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/Cauhinh.png)
 
