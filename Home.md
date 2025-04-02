@@ -182,11 +182,12 @@ Cách hoạt động:
 
 a. Cấu hình module
 
-![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/Cauhinh.png)
+![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
 * Bước 1: Cài đặt elastic và chạy elastic
 * Bước 2: Vào trang cấu hình như trong ảnh và chọn check box , điền thông tin cấu hình elasticsearch
 * Bước 3: Nhấn xác nhận
+* Bước 4: Chọn đồng bộ dữ liệu để cập nhật dữ liệu elastic 
 
 Lưu ý: Luôn phải bật elastic để sử dụng tính năng này.
 
