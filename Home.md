@@ -125,7 +125,7 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 
 Chức năng này cho phép admin thay đổi quyền sử dụng file với từng đối tượng. 
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_func.png)
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
 
 Các đối tượng ở đây sẽ là : admin, nhóm người dùng, khác với các quyền tương ứng: 
 
