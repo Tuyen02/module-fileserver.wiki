@@ -21,98 +21,56 @@ Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướ
 ### a. Chức năng tạo file/folder mới
 Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘./nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
 
-Các thao tác tại file/folder mới như sau:
+Các thao tác tạo folder mới như sau:
 * Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
-![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc.png)
+![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/taothanhcong.png)
 
 * Chọn loại và điền tên file/folder muốn tạo -> kích nút ‘Tạo mới’ 
 
 * Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới
 
-![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/nhap%20treng%20ten.png)
+![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/taotrungten.png)
 
-Màn hình sẽ thông báo kết quả tạo mới và hiển thi file/folder ra màn hình:
+Thao tác tạo file cũng tương tự.
 
-![Hình ảnh thông báo kết quả tạo mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/sucessmess.png)
-
-### b. Chức năng xem nôi dung file/ xem nội dung folder
-Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
-* Chọn folder để xem các file/ folder con:
-
-![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/view1.png)
-
-* Chọn file để xem được nội dung của file:
-
-![Hình ảnh xem nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/view2.png)
-* Chọn file để xem nội dung các file đã nén
-
-![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/view3.png)
-
-Lưu ý: module mới chỉ phát triển để có thể xem nội dung của file text,ảnh ,pdf. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
-### c.	Chức năng tìm kiếm file
-Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
-* Nhập dữ liệu cần tìm -> chọn thể loại -> nhấn nút tìm kiếm
-
-![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/timkiem.png)
-
-Kết quả trả về sẽ có dạng như sau: 
-
-![Hình ảnh hiển thị dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture6.png)
-
-### d. Chức năng Upload file
-Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘C:\xampp\htdocs\nukeviet\uploads\fileserver\’ 
-Cách hoạt động:
-* Kích nút upload -> Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
-
-![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture9.png)
-
-Kết quả sau khi upload file trên:
-
-![Hình ảnh hiển thị kết quả upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture10.png)
-
-* Nếu upload một số loiaj file không được phép hay vượt quá dung lượng thì sẽ báo lỗi sau:
-
-![upload_false](https://github.com/Tuyen02/Wiki_imgs/blob/main/uploadfalse.png)
-
-### e. Chức năng xóa file 
+### b. Chức năng xóa 
 Chức năng này cho phép người dùng xóa file theo từng file:
 Cách hoạt động: 
 
-![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
+![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
 
 * Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên
 
-### f. Chức năng đổi tên file
+### c. Chức năng đổi tên 
 Chức năng này cho phép người dùng đổi tên file/folder.
 Cách hoạt động: 
 
-![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/renamebtn.png)
+![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
 
 * Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
 
-![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/doiten.png)
+![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_ok.png)
 
 * Nhập tên mới và nhấn nút xác nhận -> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
 * Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
 
-Lưu ý: chức năng này không cho phép đổi tên các folder có chứa con.
+![Rename false](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_false.png)
 
-### g. Chức năng sửa nội dung file
-Chức năng này cho phép người dùng cập nhật, thêm mới nội dung file. 
+### d. Chức năng sửa nội dung file
+Chức năng này cho phép người dùng cập nhật, thêm mới nội dung file text (.txt, .doc). 
 
-![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/edit.png)
+![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/edit_func.png)
 
 Cách hoạt động: 
 * Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) -> thêm /sửa nội dung -> nhấn lưu -> hệ thống sẽ trả về kết quả.
 
-![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/edit_detail.png)
+![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
 
-Lưu ý: Hiện tại chức năng này chỉ cho phép sửa nội dung file text
-### h. Chức năng sao chép và di chuyển file
+### e. Chức năng sao chép và di chuyển file
 Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sang 1 folder khác
 
-![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy.png)
+![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func.png)
 
 Cách hoạt động: 
 * Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
@@ -123,15 +81,56 @@ Cách hoạt động:
 
 * Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
 
+### f.	Chức năng tìm kiếm file
+Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
+* Nhập dữ liệu cần tìm -> chọn thể loại -> nhấn nút tìm kiếm
+
+![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/timkiem%20(2).png)
+
+Kết quả trả về sẽ được hiển thị ra màn hình như trên. 
+
+### g. Chức năng Upload file
+Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘\nukeviet\uploads\fileserver\’ 
+Cách hoạt động:
+* Kích nút upload -> Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
+
+![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/upload%20(2).png)
+
+**Lưu ý: ** một số loại file không được phép upload như: .js, .xml, .json, ...
+
+### h. Chức năng xem nôi dung file/ xem nội dung folder
+Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
+* Chọn folder để xem các file/ folder con:
+
+![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/filecon.png)
+
+* Chọn file để xem được nội dung của file:
+
+![Hình ảnh xem nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
+* Chọn file để xem nội dung các file đã nén
+
+![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfilenen.png)
+
+**Lưu ý**: module mới chỉ phát triển để có thể xem nội dung của file text( .txt, .doc), ảnh( .png, .jpg), file pdf, dạng audio (.mp3), video (.mp4),. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
+
 ### i. Chức năng phân quyền
-Chức năng này cho phép admin thay đổi quyền sử dụng file với từng đối tượng. Các đối tượng ở đây sẽ là : admin, nhóm người dùng, khác với các quyền tương ứng: 
+Chức năng này cho phép admin thay đổi quyền sử dụng file với từng đối tượng. 
+
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_func.png)
+
+Các đối tượng ở đây sẽ là : admin, nhóm người dùng, khác với các quyền tương ứng: 
+
 1 - không xem, không sửa.
+
 2 - có thể xem nhưng không sửa.
+
 3 - có thể xem và sửa. 
+
 Admin sẽ có quyền mặc định là 3. 
+
 Đây là giao diện hiển thị của admin
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm.png)
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/phanquyen.png)
 
 Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file có mức quyền bằng 2 và chỉ cho phép xem cũng như tải xuống nội dung file. 
 
@@ -143,37 +142,50 @@ Cách hoạt động như sau:
 
 ![Hình ảnh giao diện xử lý phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture25.png)
 
-Quyền sẽ được tính bằng cách cộng các check box theo cột: với hình ảnh trên thì quyền với nhóm người và khác tương ứng là 1- không xem, không sửa lên màn hình hiển thị của nhóm người đang không hiển thị file 1.png này.
+Quyền sẽ được tính bằng cách cộng các check box theo cột: với hình ảnh trên thì quyền với nhóm người và khác tương ứng là 
+
+1- không xem, không sửa lên màn hình hiển thị của nhóm người đang không hiển thị file 1.png này.
 
 ### j. Chức năng download
+
 Chức năng này cho phép bạn tải file từ hệ thống về máy.
+
 Cách hoạt động: 
+
 * Click vào icon download tương ứng với file muốn tải xuống.
 
-![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/download.png)
+![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
 
 ### k. Chức năng nén file và giải nén
+
 Chức năng này cho phép tạo file nén các file/folder cần thiết.
+
 Cách hoạt động: 
+
 * Click chọn checkbox các file cần nén và click vào nút nén
 
-![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen.png)
+![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen_func.png)
+
+* Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
+
+![check_box](https://github.com/Tuyen02/Wiki_imgs/blob/main/checkbox_nen.png)
 
 * Hệ thống sẽ hiển thị modal nén: 
 
-![modal nen](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen%20thanh%20cong.png)
+![modal nen](https://github.com/Tuyen02/Wiki_imgs/blob/main/nenok.png)
 
 * Nhập tên file nén
+
 * Nếu nhập tên file nén đã có thì hệ thống sẽ báo trùng tên và gợi ý tên mới như phần tạo mới
 
-![Hình ảnh hiển thị kết quả màn hình sau khi nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture28.png)
+![Hình ảnh hiển thị kết quả màn hình sau khi nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen%20trung%20ten.png)
 
 *  Click vào xem nội dung file nén và nhấn nút giải nén nếu cần. Hệ thống sẽ thông báo trạng thái giải nén và chuyển về màn hình chính nếu giải nén thành công
 
 ### l. Chức năng xóa file theo checkbox
 Chức năng này cho phép bạn có thể xóa các nhiều file trong 1 lần xóa dựa vào số lượng checkbox mà bạn chọn:
 
-![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoaall.png)
+![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
 
 Cách hoạt động:
 * Chọn checkbox các file cần xóa -> nhấn nút xóa như trên hình -> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
