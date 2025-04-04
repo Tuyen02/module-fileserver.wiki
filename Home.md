@@ -12,7 +12,7 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 * Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau: ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
-**Lưu ý: **: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
+**Lưu ý:** module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
 
 Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost và đang ở phiên bản thử nghiệm)
