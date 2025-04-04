@@ -102,7 +102,7 @@ Cách hoạt động:
 
 ![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/upload%20(2).png)
 
-**Lưu ý: ** một số loại file không được phép upload như: .js, .xml, .json, ...
+**Lưu ý:** một số loại file không được phép upload như: .js, .xml, .json, ...
 
 ### h. Chức năng xem nôi dung file/ xem nội dung folder
 
