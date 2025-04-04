@@ -36,6 +36,7 @@ Thao tác tạo file cũng tương tự.
 
 ### b. Chức năng xóa 
 Chức năng này cho phép người dùng xóa file theo từng file:
+
 Cách hoạt động: 
 
 ![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
@@ -44,6 +45,7 @@ Cách hoạt động:
 
 ### c. Chức năng đổi tên 
 Chức năng này cho phép người dùng đổi tên file/folder.
+
 Cách hoạt động: 
 
 ![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
@@ -63,6 +65,7 @@ Chức năng này cho phép người dùng cập nhật, thêm mới nội dung 
 ![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/edit_func.png)
 
 Cách hoạt động: 
+
 * Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) -> thêm /sửa nội dung -> nhấn lưu -> hệ thống sẽ trả về kết quả.
 
 ![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
@@ -73,6 +76,7 @@ Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sa
 ![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func.png)
 
 Cách hoạt động: 
+
 * Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
 * Chọn các folder mong muốn
 * Nhấn nút sao chép hoặc di chuyển
@@ -91,7 +95,9 @@ Kết quả trả về sẽ được hiển thị ra màn hình như trên.
 
 ### g. Chức năng Upload file
 Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘\nukeviet\uploads\fileserver\’ 
+
 Cách hoạt động:
+
 * Kích nút upload -> Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
 
 ![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/upload%20(2).png)
@@ -99,7 +105,9 @@ Cách hoạt động:
 **Lưu ý: ** một số loại file không được phép upload như: .js, .xml, .json, ...
 
 ### h. Chức năng xem nôi dung file/ xem nội dung folder
-Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file. 
+
+Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file.
+ 
 * Chọn folder để xem các file/ folder con:
 
 ![Hình ảnh xem nội dung folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/filecon.png)
@@ -114,6 +122,7 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 **Lưu ý**: module mới chỉ phát triển để có thể xem nội dung của file text( .txt, .doc), ảnh( .png, .jpg), file pdf, dạng audio (.mp3), video (.mp4),. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
 
 ### i. Chức năng phân quyền
+
 Chức năng này cho phép admin thay đổi quyền sử dụng file với từng đối tượng. 
 
 ![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_func.png)
