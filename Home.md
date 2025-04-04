@@ -23,9 +23,14 @@ Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướ
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo file/folder mới
-Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘./nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
+Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. 
+
+File/folder mới được tạo sẽ được lưu ở đường dẫn ‘./nukeviet/uploads/fileserver/’   
+
+Vd: /uploads/fileserver/abc
 
 Các thao tác tạo folder mới như sau:
+
 * Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
 ![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/taothanhcong.png)
@@ -39,6 +44,7 @@ Các thao tác tạo folder mới như sau:
 Thao tác tạo file cũng tương tự.
 
 ### b. Chức năng xóa 
+
 Chức năng này cho phép người dùng xóa file theo từng file:
 
 Cách hoạt động: 
@@ -48,6 +54,7 @@ Cách hoạt động:
 * Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên
 
 ### c. Chức năng đổi tên 
+
 Chức năng này cho phép người dùng đổi tên file/folder.
 
 Cách hoạt động: 
@@ -59,11 +66,13 @@ Cách hoạt động:
 ![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_ok.png)
 
 * Nhập tên mới và nhấn nút xác nhận -> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
+
 * Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
 
 ![Rename false](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_false.png)
 
 ### d. Chức năng sửa nội dung file
+
 Chức năng này cho phép người dùng cập nhật, thêm mới nội dung file text (.txt, .doc). 
 
 ![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
@@ -75,6 +84,7 @@ Cách hoạt động:
 ![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
 
 ### e. Chức năng sao chép và di chuyển file
+
 Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sang 1 folder khác
 
 ![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func1.png)
@@ -82,7 +92,9 @@ Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sa
 Cách hoạt động: 
 
 * Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
+
 * Chọn các folder mong muốn
+
 * Nhấn nút sao chép hoặc di chuyển
 
 ![Hình ảnh chọn folder đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/copydetail.png)
@@ -90,7 +102,9 @@ Cách hoạt động:
 * Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
 
 ### f.	Chức năng tìm kiếm file
+
 Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
+
 * Nhập dữ liệu cần tìm -> chọn thể loại -> nhấn nút tìm kiếm
 
 ![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/timkiem%20(2).png)
@@ -98,6 +112,7 @@ Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn mu
 Kết quả trả về sẽ được hiển thị ra màn hình như trên. 
 
 ### g. Chức năng Upload file
+
 Chức năng cho phép người dùng tải các file có sẵn trong máy và ghi xuống csdl cũng như đường dẫn ‘\nukeviet\uploads\fileserver\’ 
 
 Cách hoạt động:
@@ -119,6 +134,7 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 * Chọn file để xem được nội dung của file:
 
 ![Hình ảnh xem nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
+
 * Chọn file để xem nội dung các file đã nén
 
 ![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfilenen.png)
@@ -131,33 +147,30 @@ Chức năng này cho phép admin thay đổi quyền sử dụng file với t�
 
 ![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
 
-Các đối tượng ở đây sẽ là : admin, nhóm người dùng, khác với các quyền tương ứng: 
+Các đối tượng ở đây sẽ là : admin, nhóm người dùng và nhóm khác với các mức quyền tương ứng: 
 
-1 - không xem, không sửa.
+* Mức 1 - Không xem, không sửa.
 
-2 - có thể xem nhưng không sửa.
+* Mức 2 - Có thể xem nhưng không sửa.
 
-3 - có thể xem và sửa. 
+* Mức 3 - Có tất cả các quyền như xem, sửa, xóa, upload,.... 
 
-Admin sẽ có quyền mặc định là 3. 
+Admin sẽ có quyền mặc định ở mức 3( Xem, sửa, xóa,...). 
 
 Đây là giao diện hiển thị của admin
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/phanquyen.png)
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perrm_func.png)
 
-Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file có mức quyền bằng 2 và chỉ cho phép xem cũng như tải xuống nội dung file. 
+Cách hoạt động: 
 
-![Hình ảnh hiển thị giao diện phía người dùng( chỉ hiển thị các file có quyền xem)](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture24.png)
-
-Hình trên là giao diện hiển thị của nhóm người dùng với những file có quyền đọc. 
-Cách hoạt động như sau: 
 * Click nút thay đổi quyền -> lựa chọn quyền tương ứng -> nhấn lưu để cập nhật.
 
-![Hình ảnh giao diện xử lý phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/Picture25.png)
+> Giải thích hình trên
 
-Quyền sẽ được tính bằng cách cộng các check box theo cột: với hình ảnh trên thì quyền với nhóm người và khác tương ứng là 
+ * Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file có quyền ở mức 2 (Có thể xem nhưng không sửa): chỉ cho phép xem cũng như tải xuống nội dung file. 
 
-1- không xem, không sửa lên màn hình hiển thị của nhóm người đang không hiển thị file 1.png này.
+* Với nhóm khác thì đang có quyền ở mức 1 không xem, không sửa tức là file này sẽ không hiển thị với nhóm người dùng khác này
+
 
 ### j. Chức năng download
 
@@ -196,11 +209,13 @@ Cách hoạt động:
 *  Click vào xem nội dung file nén và nhấn nút giải nén nếu cần. Hệ thống sẽ thông báo trạng thái giải nén và chuyển về màn hình chính nếu giải nén thành công
 
 ### l. Chức năng xóa file theo checkbox
+
 Chức năng này cho phép bạn có thể xóa các nhiều file trong 1 lần xóa dựa vào số lượng checkbox mà bạn chọn:
 
 ![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen_func.png)
 
 Cách hoạt động:
+
 * Chọn checkbox các file cần xóa -> nhấn nút xóa như trên hình -> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 ## 3. Hướng dẫn sử dụng admin site
