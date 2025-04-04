@@ -73,7 +73,7 @@ Cách hoạt động:
 ### e. Chức năng sao chép và di chuyển file
 Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sang 1 folder khác
 
-![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func.png)
+![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func1.png)
 
 Cách hoạt động: 
 
