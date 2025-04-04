@@ -4,11 +4,11 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 ![Giao diện module file-server](https://github.com/Tuyen02/Wiki_imgs/blob/main/giao%20dien%20ngoai%20site.png)
 
 ## 1. Hướng dẫn cài đặt
-Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wiki.nukeviet.vn/nukeviet4:setup:localhost (nên chọn chế độ đa ngôn ngữ)
+* Bước 1: Tải và cài đặt NukeViet 4 theo hướng dẫn sau: https://wiki.nukeviet.vn/nukeviet4:setup:localhost (nên chọn chế độ đa ngôn ngữ)
 
-Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
+* Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
 
-Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
+* Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
 
 Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
@@ -19,7 +19,7 @@ Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướ
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo file/folder mới
-Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘C:/xampp/htdocs/nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
+Chức năng này cho phép người dùng thêm mới file/folder cả trong csdl và trong máy người dùng. File/folder mới được tạo sẽ được lưu ở đường dẫn ‘./nukeviet/uploads/fileserver/’   vd: /uploads/fileserver/abc
 
 Các thao tác tại file/folder mới như sau:
 * Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
