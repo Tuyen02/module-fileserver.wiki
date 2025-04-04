@@ -62,7 +62,7 @@ Cách hoạt động:
 ### d. Chức năng sửa nội dung file
 Chức năng này cho phép người dùng cập nhật, thêm mới nội dung file text (.txt, .doc). 
 
-![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/edit_func.png)
+![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
 
 Cách hoạt động: 
 
