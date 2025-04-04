@@ -10,7 +10,9 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 * Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị
 
-**  Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau: ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
+> Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau: 
+
+![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
 **Lưu ý:** module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
