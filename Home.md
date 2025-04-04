@@ -163,7 +163,7 @@ Cách hoạt động:
 
 * Click vào icon download tương ứng với file muốn tải xuống.
 
-![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
+![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_func.png)
 
 ### k. Chức năng nén file và giải nén
 
@@ -173,7 +173,7 @@ Cách hoạt động:
 
 * Click chọn checkbox các file cần nén và click vào nút nén
 
-![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen_func.png)
+![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen.png)
 
 * Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
 
@@ -194,7 +194,7 @@ Cách hoạt động:
 ### l. Chức năng xóa file theo checkbox
 Chức năng này cho phép bạn có thể xóa các nhiều file trong 1 lần xóa dựa vào số lượng checkbox mà bạn chọn:
 
-![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
+![Hình ảnh hiển thị chức năng xóa theo checkbox](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen_func.png)
 
 Cách hoạt động:
 * Chọn checkbox các file cần xóa -> nhấn nút xóa như trên hình -> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
