@@ -8,9 +8,11 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 * Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
 
-* Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị 
+* Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị
 
-Một số lưu ý: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
+* Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau: ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
+
+**Lưu ý: **: module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
 
 Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost và đang ở phiên bản thử nghiệm)
@@ -247,10 +249,4 @@ Các thao tác:
 * Xóa vĩnh viễn khỏi hệ thống
 
 Lưu ý: Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
-
-
-
-
-
-
 
