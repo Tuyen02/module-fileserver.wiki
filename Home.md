@@ -39,7 +39,7 @@ Chức năng này cho phép người dùng xóa file theo từng file:
 
 Cách hoạt động: 
 
-![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
+![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
 
 * Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên
 
