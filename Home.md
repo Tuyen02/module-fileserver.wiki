@@ -298,7 +298,9 @@ Cách xuất dữ liệu như sau:
 
 ### e. Chức năng xem lịch sử xóa file
 
-![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
+Truy cập trang quản trị sau đó chọn **FileServer** rồi chọn mục **Thùng rác** ở menu phía bên trái 
+
+![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/thungrac.png)
 
 Các chức năng:
 
@@ -340,7 +342,7 @@ Bạn có thể chọn xóa 1 hay nhiều dòng dữ liệu theo cách sau:
 
    Hệ thống sẽ hiển thị thông báo kết quả xóa:
 
-![delete_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa_ko.png)
+![delete_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
 
 **Lưu ý:** Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
 
