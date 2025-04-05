@@ -45,13 +45,13 @@ Thao tác tạo file cũng tương tự.
 
 ### b. Chức năng xóa 
 
-Chức năng này cho phép người dùng xóa file theo từng file:
+Chức năng này cho phép người dùng xóa theo từng folder/file:
 
 Cách hoạt động: 
 
-![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
+* Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh sau:
 
-* Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh trên
+![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
 
 ### c. Chức năng đổi tên 
 
@@ -225,8 +225,11 @@ a. Cấu hình module
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
 * Bước 1: Cài đặt elastic và chạy elastic
+
 * Bước 2: Vào trang cấu hình như trong ảnh và chọn check box , điền thông tin cấu hình elasticsearch
+
 * Bước 3: Nhấn xác nhận
+
 * Bước 4: Chọn đồng bộ dữ liệu để cập nhật dữ liệu elastic 
 
 Lưu ý: Luôn phải bật elastic để sử dụng tính năng này.
