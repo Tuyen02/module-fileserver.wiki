@@ -222,51 +222,125 @@ Cách hoạt động:
 
 ### a. Cấu hình module
 
+   Để cấu hình module bạn cần truy cập trang quản trị và chọn Module FileServer như hình sau rồi chọn mục  **Cấu hình**. Các thao tác như sau:
+
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
-* Bước 1: Cài đặt elastic và chạy elastic
+1. Cài đặt elastic và chạy elastic
 
-Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
+    Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
 
-* Bước 2: Vào trang cấu hình như trong ảnh và chọn check box , điền thông tin cấu hình elasticsearch
+2. Cấu hình elastic
 
-* Bước 3: Nhấn xác nhận
+* Bước 1: Tích chọn checkbox
 
-* Bước 4: Chọn đồng bộ dữ liệu để cập nhật dữ liệu elastic 
+* Bước 2: Điền thông tin cấu hình elastic bao gồm: địa chỉ, cổng, tài khoản và mật khẩu elastic
+
+* Bước 3: Nhấn **Lưu** để cấu hình elastic
+
+![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
+
+    Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
+
+3. Để đồng bộ hóa dữ liệu giữa cơ sở dũ liệu và elastic cần thực hiện
+
+* Bước 1: Nhấn nút đồng bộ dữ liệu.
+
+* Bước 2: Hệ thống hiển thị thông báo có muốn đồng bộ hay không nhấn **Có**
+
+![đồng bộ](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99.png) 
+
+    Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
+
+![đồng bộ ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99%20ok.png)
 
 ### b. Chức năng cấp quyền truy cập
 
+* Bước 1: Truy cập trang quản trị sau đó chọn **FileServer** ở menu phía bên trái 
+
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
-* Chọn nhóm người và nhấn xác nhận để thay đổi nhóm người có quyền có quyền truy cập.
+* Bước 2:Chọn nhóm người và nhấn **Xác nhận** để thay đổi nhóm người có quyền có quyền truy cập.
 
-Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài khoản có sẵn trong nukeViet như hình sau:
+Bạn có thể thêm nhóm người bằng cách sử dụng module **Tài khoản** và chọn mục **Nhóm thành viên** theo hướng dẫn [sau](https://wiki.nukeviet.vn/nukeviet4:admin:users#nhom_thanh_vien)
 
 ![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/Wiki_imgs/blob/main/img36.png)
 
 ### c. Chức năng export dữ liệu
 
-* Xuất dữ liệu ra file excel như sau:
+Cách xuất dữ liệu như sau: 
 
-![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic34.png)
+* Bước 1: Chọn danh mục **Fileserver** rồi chọn mục **Export** ở menu phía bên trái
+
+![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/export.png)
+
+* Bước 2: Nhấn nút **Xuất file** để tải dữ liệu xuống. File dữ liệu sẽ là file excel và có dạng như sau: 
+
+![export_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/exportok.png)
 
 ### d. Chức năng import dữ liệu
 
-* Nhập dữ liệu có sẵn vào module:
+* Bước 1: Chọn danh mục **Fileserver** rồi chọn mục **Import** ở menu phía bên trái
 
-![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic35.png)
+![import](https://github.com/Tuyen02/Wiki_imgs/blob/main/import.png)
+
+* Bước 2: Chuẩn bị dữ liệu theo đúng yêu cầu theo lưu ý phía dưới. Bạn có thể nhấn vào link file mẫu để tham khảo
+
+![luuy](https://github.com/Tuyen02/Wiki_imgs/blob/main/luuy.png)
+
+* Bước 3:  Nhấn nút **Choose File** rồi chọn file cần import lên hệ thống
+
+![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/importfile.png)
+
+    Kết quả sẽ import sẽ được hiển thị ra màn hình
+
+![import_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/importok.png)
 
 ### e. Chức năng xem lịch sử xóa file
 
 ![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
 
-Các thao tác:
+Các chức năng:
 
-* Tìm kiếm các folder/file đã bị xóa
+1. Tìm kiếm các folder/file đã bị xóa
 
-* Khôi phục các folder/file
+* Bước 1: Nhập từ khóa và loại cần tìm
 
-* Xóa vĩnh viễn khỏi hệ thống
+* Bước 2: Nhấn nút **Tìm kiếm** 
 
-Lưu ý: Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
+![tim_kiem_rac](https://github.com/Tuyen02/Wiki_imgs/blob/main/tim_kiem_rac.png)
+
+2. Khôi phục các folder/file
+
+Bạn có thể chọn khôi phục 1 hay nhiều dòng dữ liệu theo cách sau: 
+
+* Bước 1: Chọn check box và nhấn khôi phục hoặc chọn nút khôi phục màu xanh theo từng dòng
+
+![khoi_phuc](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc.png)
+
+* Bước 2: Xác nhận đồng ý khôi phục 
+
+![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ko.png)
+
+   Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
+
+![restore_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ok.png)
+
+3. Xóa rác hệ thống
+
+Bạn có thể chọn xóa 1 hay nhiều dòng dữ liệu theo cách sau: 
+
+* Bước 1: Chọn check box và nhấn biểu tượng thùng rác hoặc chọn nút xóa màu đỏ theo từng dòng
+
+![xoa_rac](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa%20rac.png)
+
+* Bước 2: Xác nhận đồng ý xóa 
+
+![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa_ko.png)
+
+   Hệ thống sẽ hiển thị thông báo kết quả xóa:
+
+![delete_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa_ko.png)
+
+**Lưu ý:** Các folder/file lưu trữ trong thùng rác quá 30 ngày sẽ bị xóa khỏi hệ thống
 
