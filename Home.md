@@ -220,7 +220,7 @@ Cách hoạt động:
 
 ## 3. Hướng dẫn sử dụng admin site
 
-a. Cấu hình module
+### a. Cấu hình module
 
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
@@ -234,7 +234,7 @@ a. Cấu hình module
 
 Lưu ý: Luôn phải bật elastic để sử dụng tính năng này.
 
-b. Chức năng cấp quyền truy cập
+### b. Chức năng cấp quyền truy cập
 
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
@@ -244,19 +244,19 @@ Với nhóm người bạn có thể thêm bằng cách sử dụng module Tài 
 
 ![Thêm nhóm người bằng module Tài khoản](https://github.com/Tuyen02/Wiki_imgs/blob/main/img36.png)
 
-c. Chức năng export dữ liệu
+### c. Chức năng export dữ liệu
 
 * Xuất dữ liệu ra file excel như sau:
 
 ![Xuất dữ liệu ra excel](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic34.png)
 
-d. Chức năng import dữ liệu
+### d. Chức năng import dữ liệu
 
 * Nhập dữ liệu có sẵn vào module:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic35.png)
 
-e. Chức năng xem lịch sử xóa file
+### e. Chức năng xem lịch sử xóa file
 
 ![Giao diện thùng rác](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic37.png)
 
