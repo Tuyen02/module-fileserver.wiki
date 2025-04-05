@@ -29,19 +29,35 @@ File/folder mới được tạo sẽ được lưu ở đường dẫn ‘./nuk
 
 Vd: /uploads/fileserver/abc
 
-Các thao tác tạo folder mới như sau:
+1. Các thao tác tạo thư mục mới như sau:
 
-* Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
+* Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
 ![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/taothanhcong.png)
 
-* Chọn loại và điền tên file/folder muốn tạo -> kích nút ‘Tạo mới’ 
+* Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút ‘Tạo mới’ 
 
-* Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới
+2. Các thao tác tạo tệp mới như sau ( Các file được tạo sẽ là tệptrống):
+
+* Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
+
+![Hình ảnh modal tạo file mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_file.png)
+
+* Bước 2: Chọn loại **Tệp** và điền tên tệp muốn tạo -> Nhập mã capcha -> Kích nút ‘Tạo mới’ 
+
+![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_tep_ok.png)
+
+  Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới và yêu cầu nhập lại 
 
 ![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/taotrungten.png)
 
-Thao tác tạo file cũng tương tự.
+  Nếu nhập tên file có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
+
+![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/sai_duoi.png)
+
+  Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
+
+![capcha_sai](https://github.com/Tuyen02/Wiki_imgs/blob/main/capcha_sai.png)
 
 ### b. Chức năng xóa 
 
@@ -49,9 +65,18 @@ Chức năng này cho phép người dùng xóa theo từng folder/file:
 
 Cách hoạt động: 
 
-* Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh sau:
+* Bước 1: Chọn file cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh sau:
 
 ![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
+
+* Bước 2: Nhấn **Ok** để xác nhận xóa 
+
+![xn_xoa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xn_xoa.png)
+
+  Thông báo sau khi xóa:
+
+![xoa_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
+
 
 ### c. Chức năng đổi tên 
 
@@ -59,15 +84,15 @@ Chức năng này cho phép người dùng đổi tên file/folder.
 
 Cách hoạt động: 
 
+* Bước 1: Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
+
 ![Hình ảnh chọn chức năng đổi tên file/folder](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoafunc.png)
 
-* Chọn file/folder cần đổi tên và nhấn nút đổi tên như trên hình
+* Bước 2: Nhập tên mới và nhấn nút xác nhận -> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
 
 ![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_ok.png)
 
-* Nhập tên mới và nhấn nút xác nhận -> hệ thống thông báo kết quả rồi hiển thị lại dữ liệu sau khi đổi tên 
-
-* Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
+  Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
 
 ![Rename false](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_false.png)
 
@@ -75,11 +100,15 @@ Cách hoạt động:
 
 Chức năng này cho phép người dùng cập nhật, thêm mới nội dung file text (.txt, .doc). 
 
-![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
-
 Cách hoạt động: 
 
-* Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) -> thêm /sửa nội dung -> nhấn lưu -> hệ thống sẽ trả về kết quả.
+* Bước 1: Chọn file text mà bạn cần thêm, sửa nội dung (Bạn có thể nhấn nút theo màn hình hoặc click trực tiếp và tên file) 
+
+![Hình ảnh chọn chức năng sửa nội dung file](https://github.com/Tuyen02/Wiki_imgs/blob/main/down_func.png)
+
+* Bước 2: Thêm /sửa nội dung.
+
+* Bước 3: Nhấn lưu -> hệ thống sẽ trả về kết quả.
 
 ![Giao điện hiển thị kết quả và nội dung khi sửa và nhấn lưu](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfiletext.png)
 
@@ -87,25 +116,31 @@ Cách hoạt động:
 
 Chức năng này cho phép người dùng sao chép hoặc di chuyển file/ sang 1 folder khác
 
-![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func1.png)
-
 Cách hoạt động: 
 
-* Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
+* Bước 1: Click nút icon như trong hình trên -> hệ thống sẽ chuyển sang trang sao chép
 
-* Chọn các folder mong muốn
+![Hình ảnh chọn chức năng sao chép](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move_func1.png)
 
-* Nhấn nút sao chép hoặc di chuyển
+* Bươc 2: Chọn các folder đích ( folder để file mới được sao chép hay copy đến )
 
-![Hình ảnh chọn folder đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/copydetail.png)
+![folder_dich](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move.png)
 
-* Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
+* Bước 3: Nhấn nút sao chép hoặc di chuyển
+
+![Hình ảnh chọn folder đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy_detail.png)
+
+  Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
+
+![file_ton_tai](https://github.com/Tuyen02/Wiki_imgs/blob/main/file_exited.png)
 
 ### f.	Chức năng tìm kiếm file
 
 Chức năng cho phép bạn tìm kiếm theo tên và thể loại mà bạn muốn tìm kiếm: 
 
-* Nhập dữ liệu cần tìm -> chọn thể loại -> nhấn nút tìm kiếm
+Bước 1: Nhập từ khóa tên folde/file cần tìm -> chọn thể loại (Tất cả / Thư mục /Tệp )
+
+Bước 2: Nhấn **Tìm kiếm**
 
 ![Hình ảnh chọn dữ liệu tìm kiếm](https://github.com/Tuyen02/Wiki_imgs/blob/main/timkiem%20(2).png)
 
@@ -117,7 +152,9 @@ Chức năng cho phép người dùng tải các file có sẵn trong máy và g
 
 Cách hoạt động:
 
-* Kích nút upload -> Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
+* Bước 1: Kích nút **Tải lên**
+
+* Bước 2: Chọn file cần upload -> Nhấn mở -> File sẽ được thêm và hiển thị ra màn hình
 
 ![Hình ảnh chọn file để upload](https://github.com/Tuyen02/Wiki_imgs/blob/main/upload%20(2).png)
 
@@ -145,8 +182,6 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 
 Chức năng này cho phép admin thay đổi quyền sử dụng file với từng đối tượng. 
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
-
 Các đối tượng ở đây sẽ là : admin, nhóm người dùng và nhóm khác với các mức quyền tương ứng: 
 
 * Mức 1 - Không xem, không sửa.
@@ -157,20 +192,23 @@ Các đối tượng ở đây sẽ là : admin, nhóm người dùng và nhóm 
 
 Admin sẽ có quyền mặc định ở mức 3( Xem, sửa, xóa,...). 
 
-Đây là giao diện hiển thị của admin
+Cách hoạt động: 
+
+Bước 1: Click nút thay đổi quyền
+
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
+
+Bước 2: Chọn check box lựa chọn quyền tương ứng 
 
 ![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perrm_func.png)
 
-Cách hoạt động: 
+Bước 3: Nhấn **Lưu** để cập nhật.
 
-* Click nút thay đổi quyền -> lựa chọn quyền tương ứng -> nhấn lưu để cập nhật.
-
-> Giải thích hình trên
+  Giải thích hình trên
 
  * Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file có quyền ở mức 2 (Có thể xem nhưng không sửa): chỉ cho phép xem cũng như tải xuống nội dung file. 
 
 * Với nhóm khác thì đang có quyền ở mức 1 không xem, không sửa tức là file này sẽ không hiển thị với nhóm người dùng khác này
-
 
 ### j. Chức năng download
 
@@ -178,35 +216,35 @@ Chức năng này cho phép bạn tải file từ hệ thống về máy.
 
 Cách hoạt động: 
 
-* Click vào icon download tương ứng với file muốn tải xuống.
+*  Bước 1: Click vào icon download tương ứng với file muốn tải xuống.
 
-![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_func.png)
-
+![Hình ảnh chọn chức năng tải xuống](https://github.com/Tuyen02/Wiki_imgs/blob/main/download%20(2).png)
+ 
 ### k. Chức năng nén file và giải nén
 
 Chức năng này cho phép tạo file nén các file/folder cần thiết.
 
 Cách hoạt động: 
 
-* Click chọn checkbox các file cần nén và click vào nút nén
+* Bước 1: Click chọn checkbox các file cần nén và click vào nút nén
 
 ![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen.png)
 
-* Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
+  Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
 
 ![check_box](https://github.com/Tuyen02/Wiki_imgs/blob/main/checkbox_nen.png)
 
-* Hệ thống sẽ hiển thị modal nén: 
+  Hệ thống sẽ hiển thị modal nén: 
 
 ![modal nen](https://github.com/Tuyen02/Wiki_imgs/blob/main/nenok.png)
 
-* Nhập tên file nén
+* Bước 2: Nhập tên file nén
 
-* Nếu nhập tên file nén đã có thì hệ thống sẽ báo trùng tên và gợi ý tên mới như phần tạo mới
+  Nếu nhập tên file nén đã có thì hệ thống sẽ báo trùng tên và gợi ý tên mới như phần tạo mới
 
 ![Hình ảnh hiển thị kết quả màn hình sau khi nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen%20trung%20ten.png)
 
-*  Click vào xem nội dung file nén và nhấn nút giải nén nếu cần. Hệ thống sẽ thông báo trạng thái giải nén và chuyển về màn hình chính nếu giải nén thành công
+* Bước 3: Click vào xem nội dung file nén và nhấn nút giải nén nếu cần. Hệ thống sẽ thông báo trạng thái giải nén và chuyển về màn hình chính nếu giải nén thành công
 
 ### l. Chức năng xóa file theo checkbox
 
@@ -216,19 +254,25 @@ Chức năng này cho phép bạn có thể xóa các nhiều file trong 1 lần
 
 Cách hoạt động:
 
-* Chọn checkbox các file cần xóa -> nhấn nút xóa như trên hình -> xác nhận xóa. Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
+* Bước 1: Chọn checkbox các file cần xóa 
+
+* Bước 2: Nhấn nút xóa như trên hình 
+
+* Bước 3: Xác nhận xóa. 
+
+  Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 ## 3. Hướng dẫn sử dụng admin site
 
 ### a. Cấu hình module
 
-   Để cấu hình module bạn cần truy cập trang quản trị và chọn Module FileServer như hình sau rồi chọn mục  **Cấu hình**. Các thao tác như sau:
+Để cấu hình module bạn cần truy cập trang quản trị và chọn Module FileServer như hình sau rồi chọn mục  **Cấu hình**. Các thao tác như sau:
 
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
 1. Cài đặt elastic và chạy elastic
 
-    Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
+  Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
 
 2. Cấu hình elastic
 
@@ -240,7 +284,7 @@ Cách hoạt động:
 
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
-    Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
+  Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
 
 3. Để đồng bộ hóa dữ liệu giữa cơ sở dũ liệu và elastic cần thực hiện
 
@@ -250,7 +294,7 @@ Cách hoạt động:
 
 ![đồng bộ](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99.png) 
 
-    Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
+  Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
 
 ![đồng bộ ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99%20ok.png)
 
@@ -292,7 +336,7 @@ Cách xuất dữ liệu như sau:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/importfile.png)
 
-    Kết quả sẽ import sẽ được hiển thị ra màn hình
+  Kết quả sẽ import sẽ được hiển thị ra màn hình
 
 ![import_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/importok.png)
 
@@ -324,7 +368,7 @@ Bạn có thể chọn khôi phục 1 hay nhiều dòng dữ liệu theo cách s
 
 ![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ko.png)
 
-   Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
+  Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
 
 ![restore_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ok.png)
 
@@ -340,7 +384,7 @@ Bạn có thể chọn xóa 1 hay nhiều dòng dữ liệu theo cách sau:
 
 ![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa_ko.png)
 
-   Hệ thống sẽ hiển thị thông báo kết quả xóa:
+  Hệ thống sẽ hiển thị thông báo kết quả xóa:
 
 ![delete_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
 
