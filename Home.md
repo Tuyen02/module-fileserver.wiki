@@ -226,13 +226,13 @@ Cách hoạt động:
 
 * Bước 1: Cài đặt elastic và chạy elastic
 
+Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
+
 * Bước 2: Vào trang cấu hình như trong ảnh và chọn check box , điền thông tin cấu hình elasticsearch
 
 * Bước 3: Nhấn xác nhận
 
 * Bước 4: Chọn đồng bộ dữ liệu để cập nhật dữ liệu elastic 
-
-Lưu ý: Luôn phải bật elastic để sử dụng tính năng này.
 
 ### b. Chức năng cấp quyền truy cập
 
