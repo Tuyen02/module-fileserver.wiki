@@ -160,7 +160,7 @@ Cách hoạt động:
 
 **Lưu ý:** một số loại file không được phép upload như: .js, .xml, .json, ...
 
-### h. Chức năng xem nôi dung file/ xem nội dung folder
+### h. Chức năng xem nội dung file/ xem nội dung folder
 
 Với chức năng này thì người dùng chỉ cần click vào file/folder để xem nội dung file.
  
