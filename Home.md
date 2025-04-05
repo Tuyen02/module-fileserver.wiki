@@ -47,15 +47,15 @@ Vd: /uploads/fileserver/abc
 
 ![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_tep_ok.png)
 
-  Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới và yêu cầu nhập lại 
+** Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới và yêu cầu nhập lại 
 
 ![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/taotrungten.png)
 
-  Nếu nhập tên file có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
+** Nếu nhập tên file có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
 
 ![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/sai_duoi.png)
 
-  Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
+** Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
 
 ![capcha_sai](https://github.com/Tuyen02/Wiki_imgs/blob/main/capcha_sai.png)
 
@@ -73,7 +73,7 @@ Cách hoạt động:
 
 ![xn_xoa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xn_xoa.png)
 
-  Thông báo sau khi xóa:
+** Thông báo sau khi xóa:
 
 ![xoa_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
 
@@ -92,7 +92,7 @@ Cách hoạt động:
 
 ![Hình ảnh modal đổi tên](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_ok.png)
 
-  Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
+** Nếu nhập tên trùng với tên đã có thì hệ thống sẽ báo lỗi như phần tạo file và gợi ý tên mới
 
 ![Rename false](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_false.png)
 
@@ -130,7 +130,7 @@ Cách hoạt động:
 
 ![Hình ảnh chọn folder đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy_detail.png)
 
-  Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
+** Nếu trong thư mục đích đã có file. Hệ thống sẽ báo file đã tồn tại và không thể di chuyển hay sao chép file 
 
 ![file_ton_tai](https://github.com/Tuyen02/Wiki_imgs/blob/main/file_exited.png)
 
@@ -204,7 +204,7 @@ Bước 2: Chọn check box lựa chọn quyền tương ứng
 
 Bước 3: Nhấn **Lưu** để cập nhật.
 
-  Giải thích hình trên
+** Giải thích hình trên
 
  * Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những file có quyền ở mức 2 (Có thể xem nhưng không sửa): chỉ cho phép xem cũng như tải xuống nội dung file. 
 
@@ -230,17 +230,17 @@ Cách hoạt động:
 
 ![Hình ảnh chọn file/folder và chọn chức năng nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen.png)
 
-  Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
+** Nếu không chọn checkbox thì hệ thống sẽ báo lỗi: 
 
 ![check_box](https://github.com/Tuyen02/Wiki_imgs/blob/main/checkbox_nen.png)
 
-  Hệ thống sẽ hiển thị modal nén: 
+** Hệ thống sẽ hiển thị modal nén: 
 
 ![modal nen](https://github.com/Tuyen02/Wiki_imgs/blob/main/nenok.png)
 
 * Bước 2: Nhập tên file nén
 
-  Nếu nhập tên file nén đã có thì hệ thống sẽ báo trùng tên và gợi ý tên mới như phần tạo mới
+** Nếu nhập tên file nén đã có thì hệ thống sẽ báo trùng tên và gợi ý tên mới như phần tạo mới
 
 ![Hình ảnh hiển thị kết quả màn hình sau khi nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/nen%20trung%20ten.png)
 
@@ -260,7 +260,7 @@ Cách hoạt động:
 
 * Bước 3: Xác nhận xóa. 
 
-  Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
+** Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 ## 3. Hướng dẫn sử dụng admin site
 
@@ -272,7 +272,7 @@ Cách hoạt động:
 
 1. Cài đặt elastic và chạy elastic
 
-  Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
+Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
 
 2. Cấu hình elastic
 
@@ -284,7 +284,7 @@ Cách hoạt động:
 
 ![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
 
-  Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
+** Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
 
 3. Để đồng bộ hóa dữ liệu giữa cơ sở dũ liệu và elastic cần thực hiện
 
@@ -294,7 +294,7 @@ Cách hoạt động:
 
 ![đồng bộ](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99.png) 
 
-  Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
+** Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
 
 ![đồng bộ ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99%20ok.png)
 
@@ -336,7 +336,7 @@ Cách xuất dữ liệu như sau:
 
 ![Import dữ liệu](https://github.com/Tuyen02/Wiki_imgs/blob/main/importfile.png)
 
-  Kết quả sẽ import sẽ được hiển thị ra màn hình
+** Kết quả sẽ import sẽ được hiển thị ra màn hình
 
 ![import_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/importok.png)
 
@@ -368,7 +368,7 @@ Bạn có thể chọn khôi phục 1 hay nhiều dòng dữ liệu theo cách s
 
 ![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ko.png)
 
-  Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
+** Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
 
 ![restore_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ok.png)
 
@@ -384,7 +384,7 @@ Bạn có thể chọn xóa 1 hay nhiều dòng dữ liệu theo cách sau:
 
 ![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa_ko.png)
 
-  Hệ thống sẽ hiển thị thông báo kết quả xóa:
+** Hệ thống sẽ hiển thị thông báo kết quả xóa:
 
 ![delete_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
 
