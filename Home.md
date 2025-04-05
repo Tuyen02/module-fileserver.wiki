@@ -10,16 +10,16 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 * Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị
 
-Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau: 
+Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau:
+
+* Bước 1 : Tải và cài đặt Nukeviet 4 theo hướng dẫn trên
+
+* Bước 2: Sau khi cài đặt xong vào trang quản trị ở phần **Mở rộng** chọn **Quản lý ứng dụng** rồi thực hiện thêm gói module như hình sau: 
 
 ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
-**Lưu ý:** module có sử dụng thư viện PhpSpreadsheet và elasticsearch.Vui lòng cài đặt trước khi sử dụng.
+**Lưu ý:** Module có sử dụng thư viện PhpSpreadsheet. Vui lòng cài đặt trước khi sử dụng.
 Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
-
-Để cấu hình elastic hãy sửa lại ở menu Cấu hình trong giao diện Admin (chức năng này chỉ hoạt động trong localhost và đang ở phiên bản thử nghiệm)
-
-![elastic_config](https://github.com/Tuyen02/Wiki_imgs/blob/main/Cauhinh.png)
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo file/folder mới
