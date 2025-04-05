@@ -35,7 +35,7 @@ Vd: /uploads/fileserver/abc
 
 ![Hình ảnh modal tạo file/folder mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/taothanhcong.png)
 
-* Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút ‘Tạo mới’ 
+* Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới **
 
 2. Các thao tác tạo tệp mới như sau (Các file được tạo sẽ là tệp trống):
 
@@ -43,7 +43,7 @@ Vd: /uploads/fileserver/abc
 
 ![Hình ảnh modal tạo file mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_file.png)
 
-* Bước 2: Chọn loại **Tệp** và điền tên tệp muốn tạo -> Nhập mã capcha -> Kích nút ‘Tạo mới’ 
+* Bước 2: Chọn loại **Tệp** và điền tên tệp muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới** 
 
 ![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_tep_ok.png)
 
@@ -176,7 +176,7 @@ Với chức năng này thì người dùng chỉ cần click vào file/folder �
 
 ![Hình ảnh xem nội dung file nén](https://github.com/Tuyen02/Wiki_imgs/blob/main/xemfilenen.png)
 
-**Lưu ý**: module mới chỉ phát triển để có thể xem nội dung của file text( .txt, .doc), ảnh( .png, .jpg), file pdf, dạng audio (.mp3), video (.mp4),. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
+**Lưu ý**: module mới chỉ phát triển để có thể xem nội dung của file text (.txt, .doc), ảnh (.png, .jpg), file pdf, dạng audio (.mp3), video (.mp4),. Chức năng xem các thể loại file khác sẽ được cập nhật sớm.
 
 ### i. Chức năng phân quyền
 
