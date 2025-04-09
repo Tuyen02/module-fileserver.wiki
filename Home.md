@@ -200,7 +200,7 @@ Bước 1: Click nút thay đổi quyền
 
 Bước 2: Chọn checkbox lựa chọn quyền tương ứng 
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perrm_func.png)
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_detail.png)
 
 Bước 3: Nhấn **Lưu** để cập nhật.
 
