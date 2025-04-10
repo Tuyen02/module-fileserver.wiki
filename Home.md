@@ -198,9 +198,9 @@ Bước 1: Click nút thay đổi quyền
 
 ![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/rename_func.png)
 
-Bước 2: Chọn checkbox lựa chọn quyền tương ứng 
+Bước 2: Chọn selectbox lựa chọn quyền tương ứng 
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/perm_detail.png)
+![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/Wiki_imgs/blob/main/newperm.png)
 
 Bước 3: Nhấn **Lưu** để cập nhật.
 
