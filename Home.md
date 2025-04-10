@@ -8,7 +8,9 @@ Module fileserver - module cho phép người dùng quản lý dữ liệu như 
 
 * Bước 2: Tải module theo link sau: https://github.com/Tuyen02/module-fileserver và sao chép 2 file module, themes vào phần cài đặt nukeviet đã cài đặt
 
-* Bước 3: Sau khi cài đặt xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị
+* Bước 3: Ở trang quản trị chọn mục **Quản lý module** chọn **Thiết lập module mới** và chọn **Cài đặt** với module Fileserver
+
+* Bước 4: Sau khi thiết lập xong vào trang quản trị mục "Thiết lập layout" chọn layout "main" cho module fileserver mở module fileserver từ trang quản trị
 
 Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng như sau:
 
