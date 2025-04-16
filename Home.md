@@ -270,13 +270,23 @@ Hệ thống sẽ thông báo và hiển thị kết quả xóa ra màn hình.
 
 Để cấu hình module bạn cần truy cập trang quản trị và chọn Module FileServer như hình sau rồi chọn mục  **Cấu hình**. Các thao tác như sau:
 
-![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
+![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cau%20hinh.png)
 
-1. Cài đặt Elasticsearch và chạy Elasticsearch
+1. Cấu hình Captcha
+
+* Bước 1: Tích chọn checkbox 
+
+* Bước 2: Nhấn **Lưu**
+
+![Cau hinh captcha](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinhcapcha.png)
+
+2. Cấu hình Elasticsearch
+
+Đầu tiên bạn phải cài đặt Elasticsearch và chạy Elasticsearch
 
 Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt Elasticsearch](https://viblo.asia/p/series-elasticsearch-huong-dan-cai-dat-elasticsearch-tren-windows-10-3P0lPmBp5ox)
 
-2. Cấu hình Elasticsearch
+Sau đó ở trang quản trị
 
 * Bước 1: Tích chọn checkbox
 
@@ -284,7 +294,7 @@ Bạn có thể tham khảo cách cài đặt sau: [Hướng dẫn cài đặt E
 
 * Bước 3: Nhấn **Lưu** để cấu hình Elasticsearch
 
-![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinh1.png)
+![cấu hình](https://github.com/Tuyen02/Wiki_imgs/blob/main/cauhinhES.png)
 
 Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
 
@@ -294,7 +304,7 @@ Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như 
 
 * Bước 2: Hệ thống hiển thị thông báo có muốn đồng bộ hay không nhấn **Có**
 
-![đồng bộ](https://github.com/Tuyen02/Wiki_imgs/blob/main/%C4%91%E1%BB%93ng%20b%E1%BB%99.png) 
+![đồng bộ](https://github.com/Tuyen02/Wiki_imgs/blob/main/dongbodulieuES.png) 
 
 Sau khi nhấn có hệ thống sẽ hiển thị thông báo 
 
