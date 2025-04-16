@@ -298,7 +298,9 @@ Sau đó ở trang quản trị
 
 Sau khi cấu hình thành công hệ thống sẽ thông báo kết quả như trên hình
 
-3. Để đồng bộ hóa dữ liệu giữa cơ sở dũ liệu và Elasticsearch cần thực hiện
+3. Đồng bộ hóa dữ liệu giữa cơ sở dữ liệu và Elasticsearch 
+
+**Lưu ý:** Để đồng bộ dữ liệu bạn cần hoàn thành bước 2 trước khi thự hiện.
 
 * Bước 1: Nhấn nút đồng bộ dữ liệu.
 
