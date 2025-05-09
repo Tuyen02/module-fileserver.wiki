@@ -21,7 +21,7 @@ Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng n
 ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
 **Lưu ý:** Module có sử dụng thư viện PhpSpreadsheet và PhpWord. Vui lòng cài đặt trước khi sử dụng.
-Bạn có thể cài đặt PhpSpreadsheet và PhpWord qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8
+Bạn có thể cài đặt PhpSpreadsheet và PhpWord qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8 và https://www.youtube.com/watch?v=MQoICgfDeqg
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo tệp/thư mục mới
