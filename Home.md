@@ -35,21 +35,33 @@ Vd: /uploads/fileserver/abc
 
 * Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
-![Hình ảnh modal tạo tệp/thư mục mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/taothanhcong.png)
+![Hình ảnh modal tạo tệp/thư mục mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/105%20tao%20thu%20muc%20thanh%20cong.png)
 
 * Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới **
+
+Hệ thông sẽ thông báo nếu tại tành công 
+
+![](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc%20thanh%20cong.png)
 
 2. Các thao tác tạo tệp mới như sau (Các tệp được tạo sẽ là tệp trống):
 
 * Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
 
-![Hình ảnh modal tạo tệp mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_file.png)
+![Hình ảnh modal tạo tệp mới](https://github.com/Tuyen02/Wiki_imgs/blob/main/105tao%20tep%20thanh%20cong.png)
 
 * Bước 2: Chọn loại **Tệp** và điền tên tệp muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới** 
 
-![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao_tep_ok.png)
+![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/105tao%20thanh%20cong.png)
 
-Nếu nhập tên đã có hệ thống sẽ báo trùng tên và gợi ý tên mới và yêu cầu nhập lại 
+>  **Một số lưu ý cho phần đặt tên**
+
+![luu y dat ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/105%20luu%20y.png)
+
+Hệ thống đã có phần gợi ý nếu tên bạn đặt đã bị trùng:
+
+![trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/105goi%20y%20ten%20moi.png)
+
+Nhưng nếu bạn vẫn nhấn nút tạo thì hệ thống sẽ thông báo lỗi và yêu cầu thực hiện lại thao tác
 
 ![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/taotrungten.png)
 
