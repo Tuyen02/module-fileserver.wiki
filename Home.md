@@ -53,7 +53,7 @@ Hệ thông sẽ thông báo nếu tại tành công
 
 ![ket_qua_tao_file](https://github.com/Tuyen02/Wiki_imgs/blob/main/105tao%20thanh%20cong.png)
 
->  **Một số lưu ý cho phần đặt tên**
+   **Một số lưu ý cho phần đặt tên**
 
 ![luu y dat ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/105%20luu%20y.png)
 
