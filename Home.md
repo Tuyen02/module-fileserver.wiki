@@ -57,19 +57,19 @@ Hệ thông sẽ thông báo nếu tại tành công
 
 ![luu y dat ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/105%20luu%20y.png)
 
-Hệ thống đã có phần gợi ý nếu tên bạn đặt đã bị trùng:
+* Hệ thống đã có phần gợi ý nếu tên bạn đặt đã bị trùng:
 
 ![trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/105goi%20y%20ten%20moi.png)
 
-Nhưng nếu bạn vẫn nhấn nút tạo thì hệ thống sẽ thông báo lỗi và yêu cầu thực hiện lại thao tác
+* Nhưng nếu bạn vẫn nhấn nút tạo thì hệ thống sẽ thông báo lỗi và yêu cầu thực hiện lại thao tác
 
 ![nhap trung ten](https://github.com/Tuyen02/Wiki_imgs/blob/main/taotrungten.png)
 
-Nếu nhập tên tệp có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
+* Nếu nhập tên tệp có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
 
 ![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/sai_duoi.png)
 
-Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
+* Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
 
 ![capcha_sai](https://github.com/Tuyen02/Wiki_imgs/blob/main/capcha_sai.png)
 
