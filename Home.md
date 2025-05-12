@@ -69,7 +69,7 @@ Hệ thông sẽ thông báo nếu tại tành công
 
 * Nếu nhập tên tệp có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
 
-![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/sai_duoi.png)
+![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/Screenshot%202025-05-12%20213617.png)
 
 * Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
 
