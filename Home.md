@@ -16,7 +16,9 @@ Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng n
 
 * Bước 1 : Tải và cài đặt Nukeviet 4.5.06 theo hướng dẫn trên
 
-* Bước 2: Sau khi cài đặt xong vào trang quản trị ở phần **Mở rộng** chọn **Quản lý ứng dụng** rồi thực hiện thêm gói module như hình sau: 
+Để thêm gói ứng dụng vào hệ thống bạn cần giải nén file zip tải về từ link github và nén 2 thư mục **module ,themes** và tệp **config.php** thành 1 file nén mới
+
+* Bước 2: Sau khi cài đặt xong vào trang quản trị ở phần **Mở rộng** chọn **Quản lý ứng dụng** rồi thực hiện thêm gói module như hình sau (hãy chọn file nén mà bạn đã tạo từ các thư mục module, themes và tệp config.php): 
 
 ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
