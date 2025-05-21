@@ -41,7 +41,7 @@ Vd: /uploads/fileserver/abc
 
 * Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới **
 
-Hệ thông sẽ thông báo nếu tại tành công 
+Hệ thống sẽ thông báo nếu tại tành công 
 
 ![](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc%20thanh%20cong.png)
 
