@@ -29,10 +29,6 @@ Bạn có thể cài đặt PhpSpreadsheet và PhpWord qua ứng dụng Composer
 ### a. Chức năng tạo tệp/thư mục mới
 Chức năng này cho phép người dùng thêm mới tệp/thư mục cả trong csdl và trong máy người dùng. 
 
-Tệp/thư mục mới được tạo sẽ được lưu ở đường dẫn ‘./nukeviet/uploads/fileserver/’   
-
-Vd: /uploads/fileserver/abc
-
 1. Các thao tác tạo thư mục mới như sau:
 
 * Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
