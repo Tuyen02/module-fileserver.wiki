@@ -142,7 +142,8 @@ Cách hoạt động:
 
 ![Hình ảnh chọn thư mục đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone_ok1.png)
 
-Nếu trong thư mục đích đã có tệp . 
+Nếu trong thư mục đích đã có tệp:
+
 TH1: Nếu nội dung của tệp có khác so với nội dung tệp trong thư mục đích thì thư tệp mới sẽ ghi đè tệp cũ và tệp cũ sẽ bị loiaj bỏ khỏi hệ thống.
 
 ![Hình ảnh chọn thư mục đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone_ok.png)
