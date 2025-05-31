@@ -136,15 +136,20 @@ Cách hoạt động:
 
 * Bươc 2: Chọn các thư mục đích (thư mục để tệp mới được sao chép hay copy đến)
 
-![thư mục_dich](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy%26move.png)
+![thư mục_dich](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone1.png)
 
 * Bước 3: Nhấn nút sao chép hoặc di chuyển
 
-![Hình ảnh chọn thư mục đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/copy_detail.png)
+![Hình ảnh chọn thư mục đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone_ok1.png)
 
-Nếu trong thư mục đích đã có tệp . Hệ thống sẽ báo tệp đã tồn tại và không thể di chuyển hay sao chép tệp 
+Nếu trong thư mục đích đã có tệp . 
+TH1: Nếu nội dung của tệp có khác so với nội dung tệp trong thư mục đích thì thư tệp mới sẽ ghi đè tệp cũ và tệp cũ sẽ bị loiaj bỏ khỏi hệ thống.
 
-![file_ton_tai](https://github.com/Tuyen02/Wiki_imgs/blob/main/file_exited.png)
+![Hình ảnh chọn thư mục đích muốn sao chép hoặc di chuyển](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone_ok.png)
+
+TH2: Hệ thống sẽ báo không có thay đổi (tức tệp đã tồn tại và không có thay đổi gì về nội dung) và không thể di chuyển hay sao chép tệp 
+
+![file_ton_tai](https://github.com/Tuyen02/Wiki_imgs/blob/main/clone_false.png)
 
 ### f.	Chức năng tìm kiếm tệp 
 
