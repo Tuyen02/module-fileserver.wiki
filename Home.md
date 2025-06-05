@@ -23,7 +23,7 @@ Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng n
 ![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
 
 **Lưu ý:** Module có sử dụng thư viện PhpSpreadsheet và PhpWord. Vui lòng cài đặt trước khi sử dụng.
-Bạn có thể cài đặt PhpSpreadsheet và PhpWord qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8 và https://www.youtube.com/watch?v=MQoICgfDeqg
+Bạn có thể cài đặt PhpSpreadsheet và PhpWord qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8 và https://www.youtube.com/watch?v=MQoICgfDeqg. Hoặc cài đặt trực tiếp trong project bằng cách chạy các câu lệnh sau trong terminal: `composer require phpoffice/phpspreadsheet`, `composer require phpoffice/phpword`
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo tệp/thư mục mới
@@ -335,6 +335,8 @@ Sau khi nhấn có hệ thống sẽ hiển thị thông báo
 ![Hình ảnh giao diện admin](https://github.com/Tuyen02/Wiki_imgs/blob/main/pic36.png)
 
 * Bước 2: Chọn nhóm người và nhấn **Xác nhận** để thay đổi nhóm người có quyền có quyền truy cập.
+
+Các nhóm người dùng được cấp quyền ở đây tương ứng sẽ là các user thuộc các nhóm tương ứng trong checkbox để khi bạn cài đặt phân quyền thì nhóm người nãy sẽ có các quyền chỉnh sửa tương ứng. Ví dụ: bạn đang có 1 tài khoản thuộc nhóm "Lập trình viên". Khi bạn đăng nhập vào hệ thống và muốn tương tác với các thư mục/ tệp trong module Fileserver thì bạn phải liên hệ với Admin để cấp quyền cho nhóm "Lập trình viên" của bạn. 
 
 Bạn có thể thêm nhóm người bằng cách sử dụng module **Tài khoản** và chọn mục **Nhóm thành viên** theo hướng dẫn [sau](https://wiki.nukeviet.vn/nukeviet4:admin:users#nhom_thanh_vien)
 
