@@ -20,7 +20,7 @@ Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng n
 
 * Bước 2: Sau khi cài đặt xong vào trang quản trị ở phần **Mở rộng** chọn **Quản lý ứng dụng** rồi thực hiện thêm gói module như hình sau (hãy chọn file nén mà bạn đã tạo từ các thư mục module, themes và tệp config.php): 
 
-![import module](https://github.com/Tuyen02/Wiki_imgs/blob/main/importmodule.png)
+![import module](https://github.com/Tuyen02/wiki_img/blob/main/import%20module.png)
 
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo tệp/thư mục mới
@@ -34,15 +34,13 @@ Chức năng này cho phép người dùng thêm mới tệp/thư mục cả tro
 
 * Bước 2: Chọn loại **Thư mục** và điền tên thư mục muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới **
 
-Hệ thống sẽ thông báo nếu tại tành công 
+Hệ thống sẽ thông báo nếu tại thành công 
 
-![](https://github.com/Tuyen02/Wiki_imgs/blob/main/tao%20thu%20muc%20thanh%20cong.png)
+![](https://github.com/Tuyen02/wiki_img/blob/main/tao%20ok.png)
 
 2. Các thao tác tạo tệp mới như sau (Các tệp được tạo sẽ là tệp trống):
 
 * Bước 1: Click nút tạo mới -> Hộp thoai tạo mới xuất hiện 
-
-![Hình ảnh modal tạo tệp mới](https://github.com/Tuyen02/wiki_img/blob/main/tao%20ok.png)
 
 * Bước 2: Chọn loại **Tệp** và điền tên tệp muốn tạo -> Nhập mã capcha -> Kích nút **Tạo mới** 
 
@@ -54,11 +52,9 @@ Hệ thống sẽ thông báo nếu tại tành công
 
 * Nhưng nếu bạn vẫn nhấn nút tạo thì hệ thống sẽ thông báo lỗi và yêu cầu thực hiện lại thao tác
 
-
-
 * Nếu nhập tên tệp có phần đuôi không cho phép thì sẽ hiển thị thông báo sau và yêu cầu nhập lại
 
-![sai_duoi](https://github.com/Tuyen02/Wiki_imgs/blob/main/Screenshot%202025-05-12%20213617.png)
+![sai_duoi](https://github.com/Tuyen02/wiki_img/blob/main/luu%20y%20tao%20duoi%20file.png)
 
 * Nếu nhập mã capcha sai thì hệ thống cũng sẽ thông báo và yêu cầu nhập lại
 
@@ -72,16 +68,15 @@ Cách hoạt động cho xóa theo từng thư mục/ tệp
 
 * Bước 1: Chọn tệp cần xóa rồi nhấn vào biểu tượng thùng rác ở cùng hàng như ảnh sau:
 
-![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xoa1.png)
+![Hình ảnh chọn chức năng xóa](https://github.com/Tuyen02/wiki_img/blob/main/xoa%20btn.png)
 
 * Bước 2: Nhấn **Ok** để xác nhận xóa 
 
-![xn_xoa](https://github.com/Tuyen02/Wiki_imgs/blob/main/xn_xoa.png)
+![xn_xoa](https://github.com/Tuyen02/wiki_img/blob/main/xoa%20ko%20.png)
 
 Thông báo sau khi xóa:
 
-![xoa_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/ok.png)
-
+![xoa_ok](https://github.com/Tuyen02/wiki_img/blob/main/xoa%20ok.png)
 
 Cách hoạt động cho xóa theo checkbox thư mục/ tệp
 
@@ -215,7 +210,7 @@ Bước 1: Click nút thay đổi quyền
 
 Bước 2: Chọn selectbox lựa chọn quyền tương ứng 
 
-![Hình ảnh chọn chức năng phân quyền](https://github.com/Tuyen02/wiki_img/blob/main/phan%20quyen%20.pngs)
+![chon selectbox](https://github.com/Tuyen02/wiki_img/blob/main/chon%20selectbox.png)
 
 Bước 3: Nhấn **Lưu** để cập nhật.
 
@@ -223,7 +218,7 @@ Bước 3: Nhấn **Lưu** để cập nhật.
 
 Giải thích hình trên
 
- * Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những tệp có quyền ở mức 2 (Có thể xem nhưng không sửa): chỉ cho phép xem cũng như tải xuống nội dung tệp. 
+ * Với nhóm người dùng thì sẽ chỉ cho phép hiển thị những tệp có quyền ở mức 3 (Cho phép xem và chỉnh sửa): cho phép xem cũng như chỉnh sửa nội dung tệp. 
 
 * Với nhóm khác thì đang có quyền ở mức 1 không xem, không sửa tức là tệp này sẽ không hiển thị với nhóm người dùng khác này
 
@@ -339,7 +334,7 @@ Cách xuất dữ liệu như sau:
 
 * Bước 2: Nhấn nút **Xuất file** để tải dữ liệu xuống. File dữ liệu sẽ là file excel và có dạng như sau: 
 
-![export_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/exportok.png)
+![export_ok](https://github.com/Tuyen02/wiki_img/blob/main/xuat%20file%20ok.png)
 
 ### d. Chức năng import dữ liệu
 
@@ -375,15 +370,15 @@ Bạn có thể chọn khôi phục 1 hay nhiều dòng dữ liệu theo cách s
 
 * Bước 1: Chọn check box và nhấn khôi phục hoặc chọn nút khôi phục màu xanh theo từng dòng
 
-![khoi_phuc](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc.png)
+![khoi_phuc](https://github.com/Tuyen02/wiki_img/blob/main/khoi%20phuc.png)
 
 * Bước 2: Xác nhận đồng ý khôi phục 
 
-![xac_nhan](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ko.png)
+![xac_nhan](https://github.com/Tuyen02/wiki_img/blob/main/xac%20nhan%20khoi%20phuc.png)
 
 Hệ thống sẽ hiển thị thông báo kết quả khôi phục:
 
-![restore_ok](https://github.com/Tuyen02/Wiki_imgs/blob/main/khoi_phuc_ok.png)
+![restore_ok](https://github.com/Tuyen02/wiki_img/blob/main/khoi%20phcu%20thanh%20cong.png)
 
 3. Xóa rác hệ thống
 
