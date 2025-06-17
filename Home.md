@@ -22,6 +22,8 @@ Ngoài ra bạn có thể cài module theo cách cài đặt gói ứng dụng n
 
 ![import module](https://github.com/Tuyen02/wiki_img/blob/main/import%20module.png)
 
+Lưu ý: Module có sử dụng thư viện PhpSpreadsheet. Vui lòng cài đặt trước khi sử dụng. Bạn có thể cài đặt PhpSpreadsheet qua ứng dụng Composer theo hướng dẫn sau https://www.youtube.com/watch?v=Sf196Do48n8. Hoặc cài đặt trực tiếp trong project bằng cách chạy các câu lệnh sau trong terminal: composer require phpoffice/phpspreadsheet
+
 ## 2. Hướng dẫn sử dụng ngoài site
 ### a. Chức năng tạo tệp/thư mục mới
 Chức năng này cho phép người dùng thêm mới tệp/thư mục cả trong csdl và trong máy người dùng. 
