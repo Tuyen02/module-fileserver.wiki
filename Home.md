@@ -62,6 +62,18 @@ Hệ thống sẽ thông báo nếu tại thành công
 
 ![capcha_sai](https://github.com/Tuyen02/wiki_img/blob/main/saicaptcha.png)
 
+Bạn có thể tắt tính năng captcha xác nhận theo hướng dẫn sau:
+
+Bước 1: Truy cập trang quản trị -> chọn mục **Cấu hình ** -> chọn **Thiết lập an ninh** -> chọn **Cấu hình hiển thị captcha** rồi lăn con trỏ xuống dưới 
+
+![tatcaptcha1](https://github.com/Tuyen02/wiki_img/blob/main/tat%20captcha1.png)
+
+Bước 2: Chọn **Không sử dụng** sau đó nhân  **Lưu** để hoàn thành tắt captcha
+
+![tatcaptcha 2](https://github.com/Tuyen02/wiki_img/blob/main/tatcaptcha2.png)
+
+Để bật lại captcha thì vui long thực hiện lại các thao tác như trên nhưng thay vì chọn **Không sử dụng** thì hãy chọn **Captcha hình** để bật lại.
+
 ### b. Chức năng xóa 
 
 Chức năng này cho phép người dùng xóa theo từng thư mục/tệp hoặc có thể xóa tất cả theo checkbox:
