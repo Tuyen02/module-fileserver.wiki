@@ -64,11 +64,11 @@ Hệ thống sẽ thông báo nếu tại thành công
 
 Bạn có thể tắt tính năng captcha xác nhận theo hướng dẫn sau:
 
-Bước 1: Truy cập trang quản trị -> chọn mục **Cấu hình ** -> chọn **Thiết lập an ninh** -> chọn **Cấu hình hiển thị captcha** rồi lăn con trỏ xuống dưới 
+* Bước 1: Truy cập trang quản trị -> chọn mục **Cấu hình ** -> chọn **Thiết lập an ninh** -> chọn **Cấu hình hiển thị captcha** rồi lăn con trỏ xuống dưới 
 
 ![tatcaptcha1](https://github.com/Tuyen02/wiki_img/blob/main/tat%20captcha1.png)
 
-Bước 2: Chọn **Không sử dụng** sau đó nhân  **Lưu** để hoàn thành tắt captcha
+* Bước 2: Chọn **Không sử dụng** sau đó nhân  **Lưu** để hoàn thành tắt captcha
 
 ![tatcaptcha 2](https://github.com/Tuyen02/wiki_img/blob/main/tatcaptcha2.png)
 
